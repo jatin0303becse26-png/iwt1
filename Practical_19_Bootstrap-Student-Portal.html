@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practical 19: Student Portal with Bootstrap Components</title>
+<meta name="description" content="IWT Practical 19 - Student Portal with Bootstrap Components">
+
+<style>
+:root{--navy:#14213d;--blue:#2563eb;--gold:#fca311;--ink:#222;--muted:#64748b;--paper:#f5f7fb}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 Arial,sans-serif;color:var(--ink);background:var(--paper)}
+header{background:linear-gradient(120deg,var(--navy),#294c80);color:white;padding:28px 6%;}header h1{margin:0 0 8px}
+nav{background:#fff;padding:12px 6%;box-shadow:0 2px 8px #0001}nav a{margin-right:16px;color:var(--blue);font-weight:bold;text-decoration:none}
+main{max-width:1050px;margin:28px auto;padding:0 18px}section,.card,article,aside{background:white;padding:22px;border-radius:14px;margin:18px 0;box-shadow:0 5px 18px #1e293b0d}
+h2,h3{color:var(--navy)}.tag{display:inline-block;background:#eaf1ff;color:#1d4ed8;padding:4px 10px;border-radius:20px;font-size:.85rem}
+button,.btn{border:0;border-radius:8px;background:var(--blue);color:white;padding:10px 16px;cursor:pointer;text-decoration:none}
+input,select,textarea{font:inherit;padding:10px;border:1px solid #cbd5e1;border-radius:7px;width:100%;margin:5px 0 14px}
+label{font-weight:600}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd5e1;padding:10px;text-align:left}th{background:#eaf1ff}
+footer{text-align:center;padding:22px;color:var(--muted)}img,video{max-width:100%;border-radius:10px}
+@media(max-width:650px){header{padding:22px}nav a{display:inline-block;margin:5px}main{margin:15px auto}}
+</style>
+
+</head>
+<body>
+<header><span class="tag">IWT · 26CSE0106 · Practical 19</span><h1>Student Portal with Bootstrap Components</h1><p>Bootstrap navbar, responsive navigation, forms, buttons, cards, and grid.</p></header>
+<nav><a href="#aim">Aim</a><a href="#demo">Demonstration</a><a href="#result">Result</a></nav>
+<main>
+<section id="aim"><h2>Aim</h2><p>Bootstrap navbar, responsive navigation, forms, buttons, cards, and grid.</p></section>
+<section id="demo"><h2>Practical Demonstration</h2>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"><nav class="navbar navbar-expand-lg navbar-dark bg-dark"><div class="container"><a class="navbar-brand" href="#">Jatin · Student Portal</a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">Menu</button><div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav"><li class="nav-item"><a class="nav-link" href="#">Dashboard</a></li><li class="nav-item"><a class="nav-link" href="#">Courses</a></li></ul></div></div></nav><div class="container my-4"><div class="row"><div class="col-md-6"><div class="card p-3"><h3>Jatin</h3><p>Roll No: 2610990303<br> B.E. Computer Science Engineering<br>Chitkara University · First Semester</p><button class="btn btn-primary">View</button></div></div><div class="col-md-6"><form><label class="form-label">Email</label><input class="form-control" type="email"><button class="btn btn-success mt-2">Save</button></form></div></div></div><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</section>
+<section id="result"><h2>Result</h2><p>The webpage has been created and the required concepts for Practical 19 are demonstrated.</p></section>
+</main><footer>Internet and Web Technologies · Practical 19 of 24</footer>
+</body></html>
